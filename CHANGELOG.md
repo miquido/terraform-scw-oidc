@@ -1,3 +1,10 @@
+## [1.1.3](https://gitlab.miquido.com/miquido/terraform/scw-oidc/compare/v1.1.2...v1.1.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** batch update Python dependencies (PyJWT 2, cryptography 50) ([25d46a0](https://gitlab.miquido.com/miquido/terraform/scw-oidc/commit/25d46a0ea57d7e2d2da8255c64e8b1d47dba760b))
+
 ## [1.1.2](https://gitlab.miquido.com/miquido/terraform/scw-oidc/compare/v1.1.1...v1.1.2) (2026-08-21)
 
 
