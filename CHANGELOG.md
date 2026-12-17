@@ -1,3 +1,10 @@
+## [1.1.4](https://gitlab.miquido.com/miquido/terraform/scw-oidc/compare/v1.1.3...v1.1.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **ci:** func.zip na Pythonie 3.13 (zgodnie z runtime) ([7e9c531](https://gitlab.miquido.com/miquido/terraform/scw-oidc/commit/7e9c531d0a6511fba6170eb5e361b24088bdda0b))
+
 ## [1.1.3](https://gitlab.miquido.com/miquido/terraform/scw-oidc/compare/v1.1.2...v1.1.3) (2026-12-01)
 
 
