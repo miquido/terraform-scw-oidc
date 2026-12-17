@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "local>miquido/devops/renovate-runner"
+  ],
+  "packageRules": [
+    {
+      "description": "Obraz build func.zip musi zgadzać się z `runtime` funkcji w main.tf (python313). Zmieniać razem, ręcznie (v1.1.3 zepsute przez bump do 3.14).",
+      "matchPackageNames": [
+        "rg.fr-par.scw.cloud/scwfunctionsruntimes-public/python-dep"
+      ],
+      "enabled": false
+    }
   ]
 }
